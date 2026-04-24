@@ -1,0 +1,41 @@
+from flask import Blueprint, request, jsonify
+from langgraph.graph import Graph
+from Agent.main_workflow_graph import graph
+from Agent.state_definitions import GraphState
+
+alarm_resolution_api = Blueprint("alarm", __name__)
+
+@alarm_resolution_api.route("/llm-api/resolve-alarm", methods=["POST"])
+def resolve_alarm():
+    if not request.is_json:
+        return jsonify({"error": "Request must be in JSON format"}), 400
+
+    data = request.get_json()
+    print("Incoming alerts payload", data)
+
+    # Creating a dictionary with the alarm details
+    alarm_info = {
+        "alarmId": data.get("alarmId"),
+        "summary": data.get("summary"),
+        "description": data.get("description"),
+        "severity": data.get("severity"),
+        "instance": data.get("instance"),
+        "raisedTime": data.get("raisedTime"),
+        "mountpoint": data.get("mountpoint", "/mnt"),
+    }
+
+
+    # The other fields will be added to the state by the individual nodes.
+    initial_state: GraphState = {
+        "alarm_info": alarm_info,
+    }
+
+    # Run graph and get output
+    try:
+        print("invoking graph with initial states: ", initial_state)
+        result_state = graph.invoke(initial_state)
+        return jsonify({
+            "resolution": result_state.get("resolution", "No response generated")
+        }), 200
+    except Exception as e:
+        return jsonify({"error": f"Graph execution failed: {str(e)}"}), 500

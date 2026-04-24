@@ -1,0 +1,23 @@
+from Agent.utils.llm_utils import process_logs_with_llm, build_llm_prompt
+
+def parse_and_index_node(state):
+    """
+    LangGraph node that builds a prompt from alarm metadata,
+    ingests the log file into a vector index, and queries it using LLM.
+    """
+    log_file = state["log_filename"]
+    project_name = state.get("project_name", "logs")
+
+    prompt = build_llm_prompt(
+        alarm_id=state["alarm_id"],
+        summary=state["summary"],
+        description=state["description"],
+        severity=state["severity"],
+        instance=state["instance"],
+        raised_time_str=state["raised_time"],
+        mountpoint=state["mountpoint"]
+    )
+
+    response = process_logs_with_llm(log_file, project_name, prompt)
+    state["response"] = response
+    return state

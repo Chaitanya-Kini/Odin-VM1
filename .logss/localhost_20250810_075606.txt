@@ -1,0 +1,202 @@
+=== /var/log/syslog ===
+Aug 18 00:00:14 openNMSVM systemd[1]: logrotate.service: Succeeded.
+Aug 18 00:00:14 openNMSVM systemd[1]: Finished Rotate log files.
+Aug 18 00:00:14 openNMSVM systemd[1]: man-db.service: Succeeded.
+Aug 18 00:00:14 openNMSVM systemd[1]: Finished Daily man-db regeneration.
+Aug 18 00:00:16 openNMSVM fstrim[1124691]: /mnt: 0 B (0 bytes) trimmed on /dev/disk/cloud/azure_resource-part1
+Aug 18 00:00:16 openNMSVM fstrim[1124691]: /boot/efi: 98.3 MiB (103080448 bytes) trimmed on /dev/sda15
+Aug 18 00:00:16 openNMSVM fstrim[1124691]: /: 20.3 GiB (21766266880 bytes) trimmed on /dev/sda1
+Aug 18 00:00:16 openNMSVM systemd[1]: fstrim.service: Succeeded.
+Aug 18 00:00:16 openNMSVM systemd[1]: Finished Discard unused blocks on filesystems from /etc/fstab.
+Aug 18 00:01:35 openNMSVM grafana[1533]: logger=cleanup t=2025-08-18T00:01:35.052221881Z level=info msg="Completed cleanup jobs" duration=46.309276ms
+Aug 18 00:01:35 openNMSVM grafana[1533]: logger=plugins.update.checker t=2025-08-18T00:01:35.770333106Z level=info msg="Update check succeeded" duration=313.392889ms
+Aug 18 00:05:01 openNMSVM CRON[1124827]: (root) CMD (command -v debian-sa1 > /dev/null && debian-sa1 1 1)
+Aug 18 00:11:35 openNMSVM grafana[1533]: logger=cleanup t=2025-08-18T00:11:35.044152836Z level=info msg="Completed cleanup jobs" duration=37.731938ms
+Aug 18 00:11:35 openNMSVM grafana[1533]: logger=plugins.update.checker t=2025-08-18T00:11:35.822985882Z level=info msg="Update check succeeded" duration=366.461539ms
+Aug 18 00:14:05 openNMSVM python3[984]: 2025-08-18T00:14:05.646465Z INFO ExtHandler ExtHandler [HEARTBEAT] Agent WALinuxAgent-2.14.0.1 is running as the goal state agent [DEBUG HeartbeatCounter: 1031;HeartbeatId: 2E243CB6-F097-4515-9735-EB168CBC589D;UpdateGSErrors: 0;AutoUpdate: 1;UpdateMode: SelfUpdate;]
+Aug 18 00:15:01 openNMSVM CRON[1125079]: (root) CMD (command -v debian-sa1 > /dev/null && debian-sa1 1 1)
+Aug 18 00:16:36 openNMSVM python3[984]: 2025-08-18T00:16:36.485870Z INFO ExtHandler ExtHandler Downloading agent manifest
+Aug 18 00:17:01 openNMSVM CRON[1125119]: (root) CMD (   cd / && run-parts --report /etc/cron.hourly)
+Aug 18 00:21:35 openNMSVM grafana[1533]: logger=cleanup t=2025-08-18T00:21:35.034080722Z level=info msg="Completed cleanup jobs" duration=28.187207ms
+Aug 18 00:21:35 openNMSVM grafana[1533]: logger=plugins.update.checker t=2025-08-18T00:21:35.799970031Z level=info msg="Update check succeeded" duration=342.806602ms
+Aug 18 00:22:52 openNMSVM grafana[1533]: logger=infra.usagestats t=2025-08-18T00:22:52.01762478Z level=info msg="Usage stats are ready to report"
+Aug 18 00:25:01 openNMSVM CRON[1125284]: (root) CMD (command -v debian-sa1 > /dev/null && debian-sa1 1 1)
+Aug 18 00:26:44 openNMSVM snapd[808]: storehelpers.go:916: cannot refresh: snap has no updates available: "astral-uv", "core20", "core24", "lxd", "ollama", "snapd"
+Aug 18 00:31:35 openNMSVM grafana[1533]: logger=cleanup t=2025-08-18T00:31:35.034273361Z level=info msg="Completed cleanup jobs" duration=28.356808ms
+Aug 18 00:31:35 openNMSVM grafana[1533]: logger=plugins.update.checker t=2025-08-18T00:31:35.766727254Z level=info msg="Update check succeeded" duration=310.111382ms
+Aug 18 00:35:01 openNMSVM CRON[1125473]: (root) CMD (command -v debian-sa1 > /dev/null && debian-sa1 1 1)
+Aug 18 00:41:35 openNMSVM grafana[1533]: logger=cleanup t=2025-08-18T00:41:35.025118223Z level=info msg="Completed cleanup jobs" duration=19.145873ms
+Aug 18 00:41:35 openNMSVM grafana[1533]: logger=plugins.update.checker t=2025-08-18T00:41:35.885834498Z level=info msg="Update check succeeded" duration=429.198333ms
+Aug 18 00:44:07 openNMSVM python3[984]: 2025-08-18T00:44:07.954998Z INFO ExtHandler ExtHandler [HEARTBEAT] Agent WALinuxAgent-2.14.0.1 is running as the goal state agent [DEBUG HeartbeatCounter: 1032;HeartbeatId: 2E243CB6-F097-4515-9735-EB168CBC589D;UpdateGSErrors: 0;AutoUpdate: 1;UpdateMode: SelfUpdate;]
+Aug 18 00:45:01 openNMSVM CRON[1125706]: (root) CMD (command -v debian-sa1 > /dev/null && debian-sa1 1 1)
+Aug 18 00:49:16 openNMSVM python3[984]: 2025-08-18T00:49:16.319803Z INFO CollectLogsHandler ExtHandler Starting log collection...
+Aug 18 00:49:16 openNMSVM systemd[1]: Started /usr/bin/python3 -u bin/WALinuxAgent-2.14.0.1-py3.12.egg -collect-logs.
+Aug 18 00:49:36 openNMSVM systemd[1]: collect-logs.scope: Succeeded.
+Aug 18 00:49:36 openNMSVM python3[984]: 2025-08-18T00:49:36.902410Z INFO CollectLogsHandler ExtHandler Successfully collected logs. Archive size: 7089701 b, elapsed time: 20582 ms.
+Aug 18 00:49:36 openNMSVM systemd[1]: collect-logs.scope: Consumed 1.019s CPU time.
+Aug 18 00:49:37 openNMSVM python3[984]: 2025-08-18T00:49:37.563232Z INFO CollectLogsHandler ExtHandler Successfully uploaded logs.
+Aug 18 00:51:35 openNMSVM grafana[1533]: logger=cleanup t=2025-08-18T00:51:35.047024452Z level=info msg="Completed cleanup jobs" duration=40.283853ms
+Aug 18 00:51:35 openNMSVM grafana[1533]: logger=plugins.update.checker t=2025-08-18T00:51:35.757349347Z level=info msg="Update check succeeded" duration=300.56654ms
+Aug 18 00:52:52 openNMSVM grafana[1533]: logger=infra.usagestats t=2025-08-18T00:52:52.018103457Z level=info msg="Usage stats are ready to report"
+Aug 18 00:55:01 openNMSVM CRON[1125925]: (root) CMD (command -v debian-sa1 > /dev/null && debian-sa1 1 1)
+Aug 18 01:01:35 openNMSVM grafana[1533]: logger=cleanup t=2025-08-18T01:01:35.027074822Z level=info msg="Completed cleanup jobs" duration=20.982581ms
+Aug 18 01:01:35 openNMSVM grafana[1533]: logger=plugins.update.checker t=2025-08-18T01:01:35.766704677Z level=info msg="Update check succeeded" duration=309.660199ms
+Aug 18 01:05:01 openNMSVM CRON[1126122]: (root) CMD (command -v debian-sa1 > /dev/null && debian-sa1 1 1)
+Aug 18 01:11:35 openNMSVM grafana[1533]: logger=cleanup t=2025-08-18T01:11:35.03351569Z level=info msg="Completed cleanup jobs" duration=27.602407ms
+Aug 18 01:11:35 openNMSVM grafana[1533]: logger=plugins.update.checker t=2025-08-18T01:11:35.758194623Z level=info msg="Update check succeeded" duration=301.679779ms
+Aug 18 01:14:10 openNMSVM python3[984]: 2025-08-18T01:14:10.885171Z INFO ExtHandler ExtHandler [HEARTBEAT] Agent WALinuxAgent-2.14.0.1 is running as the goal state agent [DEBUG HeartbeatCounter: 1033;HeartbeatId: 2E243CB6-F097-4515-9735-EB168CBC589D;UpdateGSErrors: 0;AutoUpdate: 1;UpdateMode: SelfUpdate;]
+Aug 18 01:15:01 openNMSVM CRON[1126358]: (root) CMD (command -v debian-sa1 > /dev/null && debian-sa1 1 1)
+Aug 18 01:16:41 openNMSVM python3[984]: 2025-08-18T01:16:41.301876Z INFO ExtHandler ExtHandler Downloading agent manifest
+Aug 18 01:17:01 openNMSVM CRON[1126401]: (root) CMD (   cd / && run-parts --report /etc/cron.hourly)
+Aug 18 01:21:35 openNMSVM grafana[1533]: logger=cleanup t=2025-08-18T01:21:35.042901476Z level=info msg="Completed cleanup jobs" duration=36.940066ms
+Aug 18 01:21:35 openNMSVM grafana[1533]: logger=plugins.update.checker t=2025-08-18T01:21:35.757905698Z level=info msg="Update check succeeded" duration=300.850256ms
+Aug 18 01:22:52 openNMSVM grafana[1533]: logger=infra.usagestats t=2025-08-18T01:22:52.017237466Z level=info msg="Usage stats are ready to report"
+Aug 18 01:25:01 openNMSVM CRON[1126578]: (root) CMD (command -v debian-sa1 > /dev/null && debian-sa1 1 1)
+Aug 18 01:31:35 openNMSVM grafana[1533]: logger=cleanup t=2025-08-18T01:31:35.025148469Z level=info msg="Completed cleanup jobs" duration=19.189974ms
+Aug 18 01:31:35 openNMSVM grafana[1533]: logger=plugins.update.checker t=2025-08-18T01:31:35.750675672Z level=info msg="Update check succeeded" duration=294.150537ms
+Aug 18 01:35:01 openNMSVM CRON[1126776]: (root) CMD (command -v debian-sa1 > /dev/null && debian-sa1 1 1)
+Aug 18 01:41:35 openNMSVM grafana[1533]: logger=cleanup t=2025-08-18T01:41:35.027388382Z level=info msg="Completed cleanup jobs" duration=21.000982ms
+Aug 18 01:41:35 openNMSVM grafana[1533]: logger=plugins.update.checker t=2025-08-18T01:41:35.785551732Z level=info msg="Update check succeeded" duration=328.442978ms
+Aug 18 01:44:16 openNMSVM python3[984]: 2025-08-18T01:44:16.894964Z INFO ExtHandler ExtHandler [HEARTBEAT] Agent WALinuxAgent-2.14.0.1 is running as the goal state agent [DEBUG HeartbeatCounter: 1034;HeartbeatId: 2E243CB6-F097-4515-9735-EB168CBC589D;UpdateGSErrors: 0;AutoUpdate: 1;UpdateMode: SelfUpdate;]
+Aug 18 01:45:01 openNMSVM CRON[1127003]: (root) CMD (command -v debian-sa1 > /dev/null && debian-sa1 1 1)
+Aug 18 01:49:37 openNMSVM python3[984]: 2025-08-18T01:49:37.634225Z INFO CollectLogsHandler ExtHandler Starting log collection...
+Aug 18 01:49:37 openNMSVM systemd[1]: Started /usr/bin/python3 -u bin/WALinuxAgent-2.14.0.1-py3.12.egg -collect-logs.
+Aug 18 01:49:58 openNMSVM systemd[1]: collect-logs.scope: Succeeded.
+Aug 18 01:49:58 openNMSVM python3[984]: 2025-08-18T01:49:58.403420Z INFO CollectLogsHandler ExtHandler Successfully collected logs. Archive size: 7094462 b, elapsed time: 20768 ms.
+Aug 18 01:49:58 openNMSVM systemd[1]: collect-logs.scope: Consumed 1.021s CPU time.
+Aug 18 01:49:58 openNMSVM python3[984]: 2025-08-18T01:49:58.854081Z INFO CollectLogsHandler ExtHandler Successfully uploaded logs.
+Aug 18 01:51:35 openNMSVM grafana[1533]: logger=cleanup t=2025-08-18T01:51:35.05750543Z level=info msg="Completed cleanup jobs" duration=50.922822ms
+Aug 18 01:51:35 openNMSVM grafana[1533]: logger=plugins.update.checker t=2025-08-18T01:51:35.751951195Z level=info msg="Update check succeeded" duration=295.041907ms
+Aug 18 01:52:52 openNMSVM grafana[1533]: logger=infra.usagestats t=2025-08-18T01:52:52.017213432Z level=info msg="Usage stats are ready to report"
+Aug 18 01:55:01 openNMSVM CRON[1127212]: (root) CMD (command -v debian-sa1 > /dev/null && debian-sa1 1 1)
+Aug 18 02:01:35 openNMSVM grafana[1533]: logger=cleanup t=2025-08-18T02:01:35.053084856Z level=info msg="Completed cleanup jobs" duration=47.174481ms
+Aug 18 02:01:35 openNMSVM grafana[1533]: logger=plugins.update.checker t=2025-08-18T02:01:35.75537345Z level=info msg="Update check succeeded" duration=299.043447ms
+Aug 18 02:05:01 openNMSVM CRON[1127402]: (root) CMD (command -v debian-sa1 > /dev/null && debian-sa1 1 1)
+Aug 18 02:11:35 openNMSVM grafana[1533]: logger=cleanup t=2025-08-18T02:11:35.033966783Z level=info msg="Completed cleanup jobs" duration=27.893216ms
+Aug 18 02:11:35 openNMSVM grafana[1533]: logger=plugins.update.checker t=2025-08-18T02:11:35.75898459Z level=info msg="Update check succeeded" duration=302.653655ms
+Aug 18 02:14:18 openNMSVM python3[984]: 2025-08-18T02:14:18.085320Z INFO ExtHandler ExtHandler [HEARTBEAT] Agent WALinuxAgent-2.14.0.1 is running as the goal state agent [DEBUG HeartbeatCounter: 1035;HeartbeatId: 2E243CB6-F097-4515-9735-EB168CBC589D;UpdateGSErrors: 0;AutoUpdate: 1;UpdateMode: SelfUpdate;]
+Aug 18 02:15:01 openNMSVM CRON[1127639]: (root) CMD (command -v debian-sa1 > /dev/null && debian-sa1 1 1)
+Aug 18 02:16:42 openNMSVM python3[984]: 2025-08-18T02:16:42.470320Z INFO ExtHandler ExtHandler Downloading agent manifest
+Aug 18 02:17:01 openNMSVM CRON[1127688]: (root) CMD (   cd / && run-parts --report /etc/cron.hourly)
+Aug 18 02:21:35 openNMSVM grafana[1533]: logger=cleanup t=2025-08-18T02:21:35.063025601Z level=info msg="Completed cleanup jobs" duration=56.58722ms
+Aug 18 02:21:35 openNMSVM grafana[1533]: logger=plugins.update.checker t=2025-08-18T02:21:35.763912428Z level=info msg="Update check succeeded" duration=307.526497ms
+Aug 18 02:22:52 openNMSVM grafana[1533]: logger=infra.usagestats t=2025-08-18T02:22:52.018054115Z level=info msg="Usage stats are ready to report"
+Aug 18 02:25:01 openNMSVM CRON[1127871]: (root) CMD (command -v debian-sa1 > /dev/null && debian-sa1 1 1)
+Aug 18 02:31:35 openNMSVM grafana[1533]: logger=cleanup t=2025-08-18T02:31:35.049367889Z level=info msg="Completed cleanup jobs" duration=43.541455ms
+Aug 18 02:31:35 openNMSVM grafana[1533]: logger=plugins.update.checker t=2025-08-18T02:31:35.752025296Z level=info msg="Update check succeeded" duration=295.445854ms
+Aug 18 02:35:01 openNMSVM CRON[1128071]: (root) CMD (command -v debian-sa1 > /dev/null && debian-sa1 1 1)
+Aug 18 02:41:35 openNMSVM grafana[1533]: logger=cleanup t=2025-08-18T02:41:35.062825864Z level=info msg="Completed cleanup jobs" duration=56.138523ms
+Aug 18 02:41:35 openNMSVM grafana[1533]: logger=plugins.update.checker t=2025-08-18T02:41:35.750120588Z level=info msg="Update check succeeded" duration=293.771564ms
+Aug 18 02:44:23 openNMSVM python3[984]: 2025-08-18T02:44:23.226625Z INFO ExtHandler ExtHandler [HEARTBEAT] Agent WALinuxAgent-2.14.0.1 is running as the goal state agent [DEBUG HeartbeatCounter: 1036;HeartbeatId: 2E243CB6-F097-4515-9735-EB168CBC589D;UpdateGSErrors: 0;AutoUpdate: 1;UpdateMode: SelfUpdate;]
+Aug 18 02:45:01 openNMSVM CRON[1128612]: (root) CMD (command -v debian-sa1 > /dev/null && debian-sa1 1 1)
+Aug 18 02:49:58 openNMSVM python3[984]: 2025-08-18T02:49:58.932786Z INFO CollectLogsHandler ExtHandler Starting log collection...
+Aug 18 02:49:58 openNMSVM systemd[1]: Started /usr/bin/python3 -u bin/WALinuxAgent-2.14.0.1-py3.12.egg -collect-logs.
+Aug 18 02:50:21 openNMSVM python3[984]: 2025-08-18T02:50:21.501720Z INFO CollectLogsHandler ExtHandler Successfully collected logs. Archive size: 7104957 b, elapsed time: 22568 ms.
+Aug 18 02:50:21 openNMSVM systemd[1]: collect-logs.scope: Succeeded.
+Aug 18 02:50:21 openNMSVM systemd[1]: collect-logs.scope: Consumed 1.034s CPU time.
+Aug 18 02:50:21 openNMSVM python3[984]: 2025-08-18T02:50:21.901386Z INFO CollectLogsHandler ExtHandler Successfully uploaded logs.
+Aug 18 02:51:35 openNMSVM grafana[1533]: logger=cleanup t=2025-08-18T02:51:35.042830115Z level=info msg="Completed cleanup jobs" duration=36.388842ms
+Aug 18 02:51:35 openNMSVM grafana[1533]: logger=plugins.update.checker t=2025-08-18T02:51:35.826177869Z level=info msg="Update check succeeded" duration=369.517842ms
+Aug 18 02:52:52 openNMSVM grafana[1533]: logger=infra.usagestats t=2025-08-18T02:52:52.017572736Z level=info msg="Usage stats are ready to report"
+Aug 18 02:55:01 openNMSVM CRON[1128850]: (root) CMD (command -v debian-sa1 > /dev/null && debian-sa1 1 1)
+Aug 18 03:01:35 openNMSVM grafana[1533]: logger=cleanup t=2025-08-18T03:01:35.046343207Z level=info msg="Completed cleanup jobs" duration=40.591666ms
+Aug 18 03:01:35 openNMSVM grafana[1533]: logger=plugins.update.checker t=2025-08-18T03:01:35.776119287Z level=info msg="Update check succeeded" duration=319.505505ms
+Aug 18 03:05:01 openNMSVM CRON[1129042]: (root) CMD (command -v debian-sa1 > /dev/null && debian-sa1 1 1)
+Aug 18 03:10:01 openNMSVM CRON[1129169]: (root) CMD (test -e /run/systemd/system || SERVICE_MODE=1 /sbin/e2scrub_all -A -r)
+Aug 18 03:11:35 openNMSVM grafana[1533]: logger=cleanup t=2025-08-18T03:11:35.042227277Z level=info msg="Completed cleanup jobs" duration=36.236745ms
+Aug 18 03:11:35 openNMSVM grafana[1533]: logger=plugins.update.checker t=2025-08-18T03:11:35.759758349Z level=info msg="Update check succeeded" duration=303.141214ms
+Aug 18 03:14:23 openNMSVM python3[984]: 2025-08-18T03:14:23.409183Z INFO ExtHandler ExtHandler [HEARTBEAT] Agent WALinuxAgent-2.14.0.1 is running as the goal state agent [DEBUG HeartbeatCounter: 1037;HeartbeatId: 2E243CB6-F097-4515-9735-EB168CBC589D;UpdateGSErrors: 0;AutoUpdate: 1;UpdateMode: SelfUpdate;]
+Aug 18 03:15:01 openNMSVM CRON[1129280]: (root) CMD (command -v debian-sa1 > /dev/null && debian-sa1 1 1)
+Aug 18 03:16:47 openNMSVM python3[984]: 2025-08-18T03:16:47.799570Z INFO ExtHandler ExtHandler Downloading agent manifest
+Aug 18 03:17:01 openNMSVM CRON[1129329]: (root) CMD (   cd / && run-parts --report /etc/cron.hourly)
+Aug 18 03:21:35 openNMSVM grafana[1533]: logger=cleanup t=2025-08-18T03:21:35.02753745Z level=info msg="Completed cleanup jobs" duration=21.025382ms
+Aug 18 03:21:35 openNMSVM grafana[1533]: logger=plugins.update.checker t=2025-08-18T03:21:35.75219017Z level=info msg="Update check succeeded" duration=295.339449ms
+Aug 18 03:22:52 openNMSVM grafana[1533]: logger=infra.usagestats t=2025-08-18T03:22:52.018267929Z level=info msg="Usage stats are ready to report"
+Aug 18 03:25:01 openNMSVM CRON[1129510]: (root) CMD (command -v debian-sa1 > /dev/null && debian-sa1 1 1)
+Aug 18 03:31:35 openNMSVM grafana[1533]: logger=cleanup t=2025-08-18T03:31:35.02495018Z level=info msg="Completed cleanup jobs" duration=19.063775ms
+Aug 18 03:31:35 openNMSVM grafana[1533]: logger=plugins.update.checker t=2025-08-18T03:31:35.761887965Z level=info msg="Update check succeeded" duration=305.372895ms
+Aug 18 03:35:01 openNMSVM CRON[1129746]: (root) CMD (command -v debian-sa1 > /dev/null && debian-sa1 1 1)
+Aug 18 03:36:07 openNMSVM systemd[1]: Starting Message of the Day...
+Aug 18 03:37:12 openNMSVM 50-motd-news[1129836]:  * Strictly confined Kubernetes makes edge and IoT secure. Learn how MicroK8s
+Aug 18 03:37:12 openNMSVM 50-motd-news[1129836]:    just raised the bar for easy, resilient and secure K8s cluster deployment.
+Aug 18 03:37:12 openNMSVM 50-motd-news[1129836]:    https://ubuntu.com/engage/secure-kubernetes-at-the-edge
+Aug 18 03:37:12 openNMSVM systemd[1]: motd-news.service: Succeeded.
+Aug 18 03:37:12 openNMSVM systemd[1]: Finished Message of the Day.
+Aug 18 03:41:35 openNMSVM grafana[1533]: logger=cleanup t=2025-08-18T03:41:35.034913665Z level=info msg="Completed cleanup jobs" duration=28.28961ms
+Aug 18 03:41:35 openNMSVM grafana[1533]: logger=plugins.update.checker t=2025-08-18T03:41:35.809459677Z level=info msg="Update check succeeded" duration=352.803572ms
+Aug 18 03:44:24 openNMSVM python3[984]: 2025-08-18T03:44:24.061756Z INFO ExtHandler ExtHandler [HEARTBEAT] Agent WALinuxAgent-2.14.0.1 is running as the goal state agent [DEBUG HeartbeatCounter: 1038;HeartbeatId: 2E243CB6-F097-4515-9735-EB168CBC589D;UpdateGSErrors: 0;AutoUpdate: 1;UpdateMode: SelfUpdate;]
+Aug 18 03:45:01 openNMSVM CRON[1130060]: (root) CMD (command -v debian-sa1 > /dev/null && debian-sa1 1 1)
+Aug 18 03:50:21 openNMSVM python3[984]: 2025-08-18T03:50:21.942171Z INFO CollectLogsHandler ExtHandler Starting log collection...
+Aug 18 03:50:21 openNMSVM systemd[1]: Started /usr/bin/python3 -u bin/WALinuxAgent-2.14.0.1-py3.12.egg -collect-logs.
+Aug 18 03:50:44 openNMSVM systemd[1]: collect-logs.scope: Succeeded.
+Aug 18 03:50:44 openNMSVM python3[984]: 2025-08-18T03:50:44.403342Z INFO CollectLogsHandler ExtHandler Successfully collected logs. Archive size: 7109962 b, elapsed time: 22460 ms.
+Aug 18 03:50:44 openNMSVM systemd[1]: collect-logs.scope: Consumed 1.032s CPU time.
+Aug 18 03:50:44 openNMSVM python3[984]: 2025-08-18T03:50:44.983050Z INFO CollectLogsHandler ExtHandler Successfully uploaded logs.
+Aug 18 03:51:35 openNMSVM grafana[1533]: logger=cleanup t=2025-08-18T03:51:35.085334351Z level=info msg="Completed cleanup jobs" duration=78.75411ms
+Aug 18 03:51:35 openNMSVM grafana[1533]: logger=plugins.update.checker t=2025-08-18T03:51:35.761797414Z level=info msg="Update check succeeded" duration=304.8872ms
+Aug 18 03:52:52 openNMSVM grafana[1533]: logger=infra.usagestats t=2025-08-18T03:52:52.017380194Z level=info msg="Usage stats are ready to report"
+Aug 18 03:55:01 openNMSVM CRON[1130276]: (root) CMD (command -v debian-sa1 > /dev/null && debian-sa1 1 1)
+Aug 18 04:01:35 openNMSVM grafana[1533]: logger=cleanup t=2025-08-18T04:01:35.046219546Z level=info msg="Completed cleanup jobs" duration=40.146056ms
+Aug 18 04:01:35 openNMSVM grafana[1533]: logger=plugins.update.checker t=2025-08-18T04:01:35.836618421Z level=info msg="Update check succeeded" duration=380.32518ms
+Aug 18 04:05:01 openNMSVM CRON[1130468]: (root) CMD (command -v debian-sa1 > /dev/null && debian-sa1 1 1)
+Aug 18 04:11:35 openNMSVM grafana[1533]: logger=cleanup t=2025-08-18T04:11:35.033647164Z level=info msg="Completed cleanup jobs" duration=27.750306ms
+Aug 18 04:11:35 openNMSVM grafana[1533]: logger=plugins.update.checker t=2025-08-18T04:11:35.834815132Z level=info msg="Update check succeeded" duration=377.968947ms
+Aug 18 04:14:25 openNMSVM python3[984]: 2025-08-18T04:14:25.213762Z INFO ExtHandler ExtHandler [HEARTBEAT] Agent WALinuxAgent-2.14.0.1 is running as the goal state agent [DEBUG HeartbeatCounter: 1039;HeartbeatId: 2E243CB6-F097-4515-9735-EB168CBC589D;UpdateGSErrors: 0;AutoUpdate: 1;UpdateMode: SelfUpdate;]
+Aug 18 04:15:01 openNMSVM CRON[1130690]: (root) CMD (command -v debian-sa1 > /dev/null && debian-sa1 1 1)
+Aug 18 04:16:49 openNMSVM python3[984]: 2025-08-18T04:16:49.608738Z INFO ExtHandler ExtHandler Downloading agent manifest
+Aug 18 04:17:01 openNMSVM CRON[1130744]: (root) CMD (   cd / && run-parts --report /etc/cron.hourly)
+Aug 18 04:21:35 openNMSVM grafana[1533]: logger=cleanup t=2025-08-18T04:21:35.052832366Z level=info msg="Completed cleanup jobs" duration=46.734682ms
+Aug 18 04:21:35 openNMSVM grafana[1533]: logger=plugins.update.checker t=2025-08-18T04:21:35.751071088Z level=info msg="Update check succeeded" duration=293.896046ms
+Aug 18 04:22:52 openNMSVM grafana[1533]: logger=infra.usagestats t=2025-08-18T04:22:52.017754926Z level=info msg="Usage stats are ready to report"
+Aug 18 04:25:01 openNMSVM CRON[1130899]: (root) CMD (command -v debian-sa1 > /dev/null && debian-sa1 1 1)
+Aug 18 04:31:35 openNMSVM grafana[1533]: logger=cleanup t=2025-08-18T04:31:35.044030837Z level=info msg="Completed cleanup jobs" duration=37.675447ms
+Aug 18 04:31:35 openNMSVM grafana[1533]: logger=plugins.update.checker t=2025-08-18T04:31:35.754887903Z level=info msg="Update check succeeded" duration=297.930159ms
+Aug 18 04:35:01 openNMSVM CRON[1131083]: (root) CMD (command -v debian-sa1 > /dev/null && debian-sa1 1 1)
+Aug 18 04:41:28 openNMSVM systemd[1]: Starting Refresh fwupd metadata and update motd...
+Aug 18 04:41:28 openNMSVM dbus-daemon[734]: [system] Activating via systemd: service name='org.freedesktop.fwupd' unit='fwupd.service' requested by ':1.1027' (uid=118 pid=1131230 comm="/usr/bin/fwupdmgr refresh " label="unconfined")
+Aug 18 04:41:28 openNMSVM systemd[1]: Starting Firmware update daemon...
+Aug 18 04:41:28 openNMSVM dbus-daemon[734]: [system] Successfully activated service 'org.freedesktop.fwupd'
+Aug 18 04:41:28 openNMSVM systemd[1]: Started Firmware update daemon.
+Aug 18 04:41:28 openNMSVM fwupdmgr[1131230]: Updating lvfs
+Aug 18 04:41:28 openNMSVM fwupdmgr[1131230]: Downloading…: 0%
+Aug 18 04:41:28 openNMSVM fwupdmgr[1131230]: Idle…: 100%
+Aug 18 04:41:28 openNMSVM fwupdmgr[1131230]: Idle…: 100%
+Aug 18 04:41:28 openNMSVM fwupdmgr[1131230]: Successfully downloaded new metadata: 1 local device supported
+Aug 18 04:41:28 openNMSVM systemd[1]: fwupd-refresh.service: Succeeded.
+Aug 18 04:41:28 openNMSVM systemd[1]: Finished Refresh fwupd metadata and update motd.
+Aug 18 04:41:35 openNMSVM grafana[1533]: logger=cleanup t=2025-08-18T04:41:35.034765106Z level=info msg="Completed cleanup jobs" duration=28.03389ms
+Aug 18 04:41:35 openNMSVM grafana[1533]: logger=plugins.update.checker t=2025-08-18T04:41:35.750574103Z level=info msg="Update check succeeded" duration=293.929934ms
+Aug 18 04:44:28 openNMSVM python3[984]: 2025-08-18T04:44:28.915667Z INFO ExtHandler ExtHandler [HEARTBEAT] Agent WALinuxAgent-2.14.0.1 is running as the goal state agent [DEBUG HeartbeatCounter: 1040;HeartbeatId: 2E243CB6-F097-4515-9735-EB168CBC589D;UpdateGSErrors: 0;AutoUpdate: 1;UpdateMode: SelfUpdate;]
+Aug 18 04:45:01 openNMSVM CRON[1131339]: (root) CMD (command -v debian-sa1 > /dev/null && debian-sa1 1 1)
+Aug 18 04:50:45 openNMSVM python3[984]: 2025-08-18T04:50:45.082084Z INFO CollectLogsHandler ExtHandler Starting log collection...
+Aug 18 04:50:45 openNMSVM systemd[1]: Started /usr/bin/python3 -u bin/WALinuxAgent-2.14.0.1-py3.12.egg -collect-logs.
+Aug 18 04:51:05 openNMSVM systemd[1]: collect-logs.scope: Succeeded.
+Aug 18 04:51:05 openNMSVM python3[984]: 2025-08-18T04:51:05.701881Z INFO CollectLogsHandler ExtHandler Successfully collected logs. Archive size: 7113942 b, elapsed time: 20619 ms.
+Aug 18 04:51:05 openNMSVM systemd[1]: collect-logs.scope: Consumed 1.035s CPU time.
+Aug 18 04:51:06 openNMSVM python3[984]: 2025-08-18T04:51:06.270166Z INFO CollectLogsHandler ExtHandler Successfully uploaded logs.
+Aug 18 04:51:35 openNMSVM grafana[1533]: logger=cleanup t=2025-08-18T04:51:35.052886076Z level=info msg="Completed cleanup jobs" duration=47.097194ms
+Aug 18 04:51:35 openNMSVM grafana[1533]: logger=plugins.update.checker t=2025-08-18T04:51:35.787178905Z level=info msg="Update check succeeded" duration=330.550364ms
+Aug 18 04:52:52 openNMSVM grafana[1533]: logger=infra.usagestats t=2025-08-18T04:52:52.017828254Z level=info msg="Usage stats are ready to report"
+Aug 18 04:55:01 openNMSVM CRON[1131555]: (root) CMD (command -v debian-sa1 > /dev/null && debian-sa1 1 1)
+Aug 18 05:01:35 openNMSVM grafana[1533]: logger=cleanup t=2025-08-18T05:01:35.052365703Z level=info msg="Completed cleanup jobs" duration=46.13018ms
+Aug 18 05:01:35 openNMSVM grafana[1533]: logger=plugins.update.checker t=2025-08-18T05:01:35.764806778Z level=info msg="Update check succeeded" duration=307.638598ms
+Aug 18 05:05:01 openNMSVM CRON[1131740]: (root) CMD (command -v debian-sa1 > /dev/null && debian-sa1 1 1)
+Aug 18 05:11:35 openNMSVM grafana[1533]: logger=cleanup t=2025-08-18T05:11:35.026930924Z level=info msg="Completed cleanup jobs" duration=20.947982ms
+Aug 18 05:11:35 openNMSVM grafana[1533]: logger=plugins.update.checker t=2025-08-18T05:11:35.761552291Z level=info msg="Update check succeeded" duration=305.206091ms
+Aug 18 05:14:31 openNMSVM python3[984]: 2025-08-18T05:14:31.719302Z INFO ExtHandler ExtHandler [HEARTBEAT] Agent WALinuxAgent-2.14.0.1 is running as the goal state agent [DEBUG HeartbeatCounter: 1041;HeartbeatId: 2E243CB6-F097-4515-9735-EB168CBC589D;UpdateGSErrors: 0;AutoUpdate: 1;UpdateMode: SelfUpdate;]
+Aug 18 05:15:01 openNMSVM CRON[1131961]: (root) CMD (command -v debian-sa1 > /dev/null && debian-sa1 1 1)
+Aug 18 05:16:50 openNMSVM python3[984]: 2025-08-18T05:16:50.072691Z INFO ExtHandler ExtHandler Downloading agent manifest
+Aug 18 05:17:01 openNMSVM CRON[1132009]: (root) CMD (   cd / && run-parts --report /etc/cron.hourly)
+Aug 18 05:21:35 openNMSVM grafana[1533]: logger=cleanup t=2025-08-18T05:21:35.027662867Z level=info msg="Completed cleanup jobs" duration=21.14759ms
+Aug 18 05:21:35 openNMSVM grafana[1533]: logger=plugins.update.checker t=2025-08-18T05:21:35.767276032Z level=info msg="Update check succeeded" duration=310.258628ms
+Aug 18 05:22:52 openNMSVM grafana[1533]: logger=infra.usagestats t=2025-08-18T05:22:52.018018315Z level=info msg="Usage stats are ready to report"
+Aug 18 05:25:01 openNMSVM CRON[1132190]: (root) CMD (command -v debian-sa1 > /dev/null && debian-sa1 1 1)
+Aug 18 05:30:08 openNMSVM systemd[1]: Started Session 4116 of user nms.
+Aug 18 05:31:35 openNMSVM grafana[1533]: logger=cleanup t=2025-08-18T05:31:35.045839809Z level=info msg="Completed cleanup jobs" duration=39.212853ms
+Aug 18 05:31:35 openNMSVM grafana[1533]: logger=plugins.update.checker t=2025-08-18T05:31:35.756604256Z level=info msg="Update check succeeded" duration=299.8957ms
+Aug 18 05:31:59 openNMSVM systemd[1]: Started Session 4117 of user nms.
+Aug 18 05:32:02 openNMSVM systemd[1]: session-4117.scope: Succeeded.
+Aug 18 05:32:39 openNMSVM systemd[1]: Started Session 4118 of user nms.
+
+=== /var/log/kern.log ===
+

@@ -1,0 +1,45 @@
+# Agent/utils/db_utils.py
+
+import mysql.connector
+import json
+
+# DB_CONFIG with the values you provided
+DB_CONFIG = {
+    'user': 'root',
+    'password': 'MyP@ssw0rd!',
+    'host': 'localhost',
+    'port': 3306,
+    'database': 'odin',
+    'autocommit': True
+}
+
+def get_infra_details_by_ip(instance_ip: str) -> dict | None:
+    """
+    Connects to the database and fetches infrastructure details for a given IP.
+    """
+    try:
+        conn = mysql.connector.connect(**DB_CONFIG)
+        cursor = conn.cursor(dictionary=True)
+
+        query = "SELECT * FROM infradetails WHERE ip_address = %s"
+        cursor.execute(query, (instance_ip,))
+
+        infra_details = cursor.fetchone()
+
+        cursor.close()
+        conn.close()
+
+        if infra_details:
+            # Convert JSON strings back to Python dictionaries
+            if 'applications' in infra_details and infra_details['applications']:
+                infra_details['applications'] = json.loads(infra_details['applications'])
+            if 'os_details' in infra_details and infra_details['os_details']:
+                infra_details['os_details'] = json.loads(infra_details['os_details'])
+
+            return infra_details
+        else:
+            return None
+
+    except mysql.connector.Error as err:
+        print(f"Error connecting to MySQL: {err}")
+        return None

@@ -1,0 +1,23 @@
+from langgraph.graph import StateGraph, START, END
+from Agent.state_definitions import GraphState
+from Agent.nodes.log_fetch_agent_node import log_fetch_agent_node
+from Agent.nodes.parse_and_index_node import parse_and_index_node
+
+# Initialize graph
+workflow = StateGraph(GraphState)
+
+# Add nodes
+workflow.add_node("fetch_logs", log_fetch_agent_node)
+workflow.add_node("parse_and_index", parse_and_index_node)
+
+# Define flow
+#workflow.set_entry_point("fetch_logs")
+#workflow.add_edge("fetch_logs", "parse_and_index")
+#workflow.set_finish_point("parse_and_index")
+
+workflow.add_edge(START, "fetch_logs")
+workflow.add_edge("fetch_logs", "parse_and_index")
+workflow.add_edge("parse_and_index", END)
+
+# Compile
+graph = workflow.compile()
